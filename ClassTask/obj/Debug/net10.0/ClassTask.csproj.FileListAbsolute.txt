@@ -1,0 +1,14 @@
+C:\Users\пк\Desktop\Hometask3.2\ClassTask\bin\Debug\net10.0\ClassTask.exe
+C:\Users\пк\Desktop\Hometask3.2\ClassTask\bin\Debug\net10.0\ClassTask.deps.json
+C:\Users\пк\Desktop\Hometask3.2\ClassTask\bin\Debug\net10.0\ClassTask.runtimeconfig.json
+C:\Users\пк\Desktop\Hometask3.2\ClassTask\bin\Debug\net10.0\ClassTask.dll
+C:\Users\пк\Desktop\Hometask3.2\ClassTask\bin\Debug\net10.0\ClassTask.pdb
+C:\Users\пк\Desktop\Hometask3.2\ClassTask\obj\Debug\net10.0\ClassTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\пк\Desktop\Hometask3.2\ClassTask\obj\Debug\net10.0\ClassTask.AssemblyInfoInputs.cache
+C:\Users\пк\Desktop\Hometask3.2\ClassTask\obj\Debug\net10.0\ClassTask.AssemblyInfo.cs
+C:\Users\пк\Desktop\Hometask3.2\ClassTask\obj\Debug\net10.0\ClassTask.csproj.CoreCompileInputs.cache
+C:\Users\пк\Desktop\Hometask3.2\ClassTask\obj\Debug\net10.0\ClassTask.dll
+C:\Users\пк\Desktop\Hometask3.2\ClassTask\obj\Debug\net10.0\refint\ClassTask.dll
+C:\Users\пк\Desktop\Hometask3.2\ClassTask\obj\Debug\net10.0\ClassTask.pdb
+C:\Users\пк\Desktop\Hometask3.2\ClassTask\obj\Debug\net10.0\ClassTask.genruntimeconfig.cache
+C:\Users\пк\Desktop\Hometask3.2\ClassTask\obj\Debug\net10.0\ref\ClassTask.dll
